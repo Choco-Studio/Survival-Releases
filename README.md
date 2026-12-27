@@ -12,7 +12,9 @@ Si usabas el instalador EXE 0.1.0 o 0.1.1, instala la versión con actualizador 
 
 ## Actualizaciones
 
-La instalación mediante EXE a partir de la versión 0.1.2 comprueba si hay una versión estable más reciente al jugar. Descarga la actualización en segundo plano y la instala al cerrar el juego. No necesitas una cuenta de GitHub. Sin conexión puedes seguir jugando.
+La instalación mediante EXE a partir de la versión 0.1.3 comprueba si hay una versión estable más reciente al jugar. Descarga la actualización en segundo plano y la instala al cerrar el juego. No necesitas una cuenta de GitHub. Sin conexión puedes seguir jugando.
+
+En Inicio, **Actualizaciones automáticas** permite activar o desactivar esta función. **Buscar actualizaciones de Survival** comprueba si hay otra versión disponible. Tenéis que instalar el juego en cada equipo una vez. Si se publica una actualización durante una partida, esperad a que termine la instalación antes de volver a jugar.
 
 El actualizador verifica la firma del manifiesto y comprueba el tamaño y el SHA-256 del instalador antes de abrirlo. Los archivos `.json` y `.sig` son para el actualizador. Para instalar por primera vez solo necesitas el archivo `.exe`. La firma del manifiesto es independiente de la firma de editor que muestra Windows.
 
